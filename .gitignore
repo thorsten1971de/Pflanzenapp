@@ -1,0 +1,20 @@
+# Xcode
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# !! WICHTIG: API-Schlüssel nie committen !!
+# Kommentieren Sie die folgende Zeile ein, sobald Sie einen echten Schlüssel eingetragen haben:
+# PlantMatch/Config/APIConfig.swift
